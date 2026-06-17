@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title> </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #000000;
+            color: #eeeeee;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px 80px;
+            font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+            -webkit-font-smoothing: antialiased;
+            /* 页面加载淡入效果 */
+            animation: fadeIn 0.8s ease-in-out;
+        }
+        .main-text {
+            font-size: clamp(24px, 5vw, 32px);
+            letter-spacing: 3px;
+            margin-bottom: clamp(40px, 8vh, 60px);
+            text-align: center;
+            font-weight: 300;
+        }
+        .pay-tip {
+            color: #999999;
+            font-size: clamp(13px, 3vw, 15px);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .qrcode-box {
+            display: flex;
+            gap: 16px;
+            margin-bottom: clamp(40px, 8vh, 50px);
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .qrcode-box img {
+            width: clamp(120px, 30vw, 140px);
+            height: auto;
+            border-radius: 4px;
+        }
+        .rule-wrap {
+            max-width: 620px;
+            color: #707070;
+            font-size: clamp(12px, 2.8vw, 13px);
+            line-height: 1.9;
+            text-align: left;
+        }
+        .rule-item {
+            margin-bottom: 14px;
+        }
+        /* 禁止长按复制和选择文字 */
+        body {
+            -webkit-user-select: none;
+            user-select: none;
+        }
+        /* 页面淡入动画 */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-text">嗯，知道了，会好的</div>
+
+    <div class="pay-tip">愿意的话，请失眠多年的普通人喝杯热茶</div>
+    <div class="qrcode-box">
+        <img src="wechat.png" alt="微信支付">
+        <img src="alipay.png" alt="支付宝支付">
+    </div>
+
+    <div class="rule-wrap">
+        <div class="rule-item">①本页面无归属者，任何人可随意复制、转载、二次修改使用，无正版版权、无个人IP，有人借文案盈利与我无关。</div>
+        <div class="rule-item">②月度收款封顶3000元，够孩子日常蔬果与自身米糊开支，当月达标后收款码临时隐藏，超额钱款全数捐赠儿童心理相关公益，分文自留。承认存有微小被更多人看见的期待，但只留基础生活费。</div>
+        <div class="rule-item">③谢绝转发、收藏、社交平台分享，心绪共鸣留在自身即可，不必刻意扩散文案。</div>
+        <div class="rule-item">④页面永久不再新增文字、改版、衍生周边、配套课程，内容终身固定不变。</div>
+        <div class="rule-item">⑤全站无访客统计、浏览计数、点赞收藏数据，不知来访人数，不依附数字产生执念。</div>
+        <div class="rule-item">⑥不绑定固定域名、不刻意永久留存，平台失效、域名过期、页面404均属常态，记住这句话便是留存。</div>
+        <div class="rule-item">⑦若往后我走出长期失眠、无法共情深夜难眠，会关停本页面，文案自然留给同境遇之人重新搭建。</div>
+    </div>
+</body>
+</html>
